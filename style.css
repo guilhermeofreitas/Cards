@@ -1,0 +1,60 @@
+body {
+    font-family: sans-serif;
+    background-color: #f0f2f5;
+    text-align: center;
+    padding: 2rem;
+}
+
+/* O container principal para centralizar o componente */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+/* O "invólucro" do nosso componente */
+.dado-container {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 2rem;
+    width: 250px;
+}
+
+/* A "face" visual do dado */
+.dado-face {
+    width: 100px;
+    height: 100px;
+    border: 3px solid #333;
+    border-radius: 10px;
+    
+    /* Centraliza o número */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: #333;
+    
+    /* Centraliza o próprio dado */
+    margin: 1rem auto;
+}
+
+/* O botão para girar */
+.dado-botao {
+    width: 100%;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    cursor: pointer;
+    background-color: #28a745; /* Verde */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.dado-botao:hover {
+    background-color: #218838;
+}
